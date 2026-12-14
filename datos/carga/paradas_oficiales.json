@@ -1,0 +1,1439 @@
+{
+  "ULUA_08_IDA": [
+    {
+      "nombre": "Terminal Matacocuite",
+      "lat": 19.12832,
+      "lng": -96.22579,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Capilla",
+      "lat": 19.127972,
+      "lng": -96.224391,
+      "minuto_recorrido": 3,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "OXXO Segundo",
+      "lat": 19.127633,
+      "lng": -96.223664,
+      "minuto_recorrido": 4,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Neto Valle",
+      "lat": 19.127681,
+      "lng": -96.218238,
+      "minuto_recorrido": 7,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Torrentes",
+      "lat": 19.135286,
+      "lng": -96.216013,
+      "minuto_recorrido": 11,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Chedraui Bosques",
+      "lat": 19.138436,
+      "lng": -96.220355,
+      "minuto_recorrido": 13,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Bosques (Curva)",
+      "lat": 19.151123,
+      "lng": -96.222555,
+      "minuto_recorrido": 15,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Paseo Natura",
+      "lat": 19.15576,
+      "lng": -96.22137,
+      "minuto_recorrido": 17,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Ponti",
+      "lat": 19.157338,
+      "lng": -96.22135,
+      "minuto_recorrido": 19,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Vázquez",
+      "lat": 19.161668,
+      "lng": -96.221692,
+      "minuto_recorrido": 20,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Gasolinera Tejería",
+      "lat": 19.167478,
+      "lng": -96.221029,
+      "minuto_recorrido": 22,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Pianissimo",
+      "lat": 19.167318,
+      "lng": -96.220551,
+      "minuto_recorrido": 24,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "La Loma",
+      "lat": 19.165949,
+      "lng": -96.216792,
+      "minuto_recorrido": 26,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Progreso",
+      "lat": 19.16326,
+      "lng": -96.20958,
+      "minuto_recorrido": 27,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Las Amapolas (AutoZone)",
+      "lat": 19.157667,
+      "lng": -96.195071,
+      "minuto_recorrido": 30,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147048,
+      "lng": -96.16732,
+      "minuto_recorrido": 33,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143309,
+      "lng": -96.158436,
+      "minuto_recorrido": 37,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Boticaria",
+      "lat": 19.145314,
+      "lng": -96.131276,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 8
+    },
+    {
+      "nombre": "IMSS (Díaz Mirón)",
+      "lat": 19.156494,
+      "lng": -96.130732,
+      "minuto_recorrido": 49,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Plaza Crystal",
+      "lat": 19.160318,
+      "lng": -96.131323,
+      "minuto_recorrido": 52,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "ISSSTE",
+      "lat": 19.172175,
+      "lng": -96.133988,
+      "minuto_recorrido": 58,
+      "tiempo_desde_anterior_min": 6
+    },
+    {
+      "nombre": "Cruz Roja",
+      "lat": 19.177899,
+      "lng": -96.134515,
+      "minuto_recorrido": 61,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Waldo's Centro",
+      "lat": 19.188958,
+      "lng": -96.135067,
+      "minuto_recorrido": 65,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Parque Zamora",
+      "lat": 19.19548,
+      "lng": -96.13598,
+      "minuto_recorrido": 67,
+      "tiempo_desde_anterior_min": 2
+    }
+  ],
+  "ULUA_08_REGRESO": [
+    {
+      "nombre": "Parque Zamora",
+      "lat": 19.194377,
+      "lng": -96.135984,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Waldo's Centro",
+      "lat": 19.188948,
+      "lng": -96.135305,
+      "minuto_recorrido": 2,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Auditorio Benito Juarez",
+      "lat": 19.177868,
+      "lng": -96.134772,
+      "minuto_recorrido": 6,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "ISSSTE",
+      "lat": 19.17213,
+      "lng": -96.13423,
+      "minuto_recorrido": 9,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Plaza Crystal",
+      "lat": 19.160297,
+      "lng": -96.131456,
+      "minuto_recorrido": 15,
+      "tiempo_desde_anterior_min": 6
+    },
+    {
+      "nombre": "IMSS (Díaz Mirón)",
+      "lat": 19.156476,
+      "lng": -96.130868,
+      "minuto_recorrido": 18,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "The Home Depot",
+      "lat": 19.145388,
+      "lng": -96.131302,
+      "minuto_recorrido": 22,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143409,
+      "lng": -96.15839,
+      "minuto_recorrido": 30,
+      "tiempo_desde_anterior_min": 8
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147115,
+      "lng": -96.167289,
+      "minuto_recorrido": 34,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Las Amapolas (AutoZone)",
+      "lat": 19.157849,
+      "lng": -96.194994,
+      "minuto_recorrido": 37,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Progreso",
+      "lat": 19.16828,
+      "lng": -96.22271,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "La Loma",
+      "lat": 19.165,
+      "lng": -96.22186,
+      "minuto_recorrido": 41,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Pianissimo",
+      "lat": 19.165,
+      "lng": -96.22186,
+      "minuto_recorrido": 43,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Gasolinera Tejería (Origas)",
+      "lat": 19.165,
+      "lng": -96.22186,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Taqueria Vázquez",
+      "lat": 19.16163,
+      "lng": -96.221689,
+      "minuto_recorrido": 47,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Ponti",
+      "lat": 19.157334,
+      "lng": -96.221435,
+      "minuto_recorrido": 48,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Paseo Natura",
+      "lat": 19.156057,
+      "lng": -96.22148,
+      "minuto_recorrido": 50,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Bosques (Curva)",
+      "lat": 19.151135,
+      "lng": -96.222664,
+      "minuto_recorrido": 52,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Chedraui Bosques",
+      "lat": 19.138436,
+      "lng": -96.220366,
+      "minuto_recorrido": 54,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Torrentes",
+      "lat": 19.135286,
+      "lng": -96.216015,
+      "minuto_recorrido": 56,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Neto Valle",
+      "lat": 19.127684,
+      "lng": -96.218238,
+      "minuto_recorrido": 60,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "OXXO Segundo",
+      "lat": 19.127626,
+      "lng": -96.22367,
+      "minuto_recorrido": 63,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Capilla",
+      "lat": 19.127975,
+      "lng": -96.22439,
+      "minuto_recorrido": 64,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Terminal Matacocuite",
+      "lat": 19.12837,
+      "lng": -96.22595,
+      "minuto_recorrido": 67,
+      "tiempo_desde_anterior_min": 3
+    }
+  ],
+  "ULUA_03_IDA": [
+    {
+      "nombre": "Terminal El Dorado",
+      "lat": 19.143916,
+      "lng": -96.234653,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "C. Dehesa",
+      "lat": 19.145542,
+      "lng": -96.234336,
+      "minuto_recorrido": 2,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Bombas",
+      "lat": 19.146392,
+      "lng": -96.234934,
+      "minuto_recorrido": 3,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Retorno Cairel",
+      "lat": 19.146753,
+      "lng": -96.235231,
+      "minuto_recorrido": 4,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Natura (Enfrente)",
+      "lat": 19.149206,
+      "lng": -96.228595,
+      "minuto_recorrido": 6,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Panadería Sarita",
+      "lat": 19.150483,
+      "lng": -96.225982,
+      "minuto_recorrido": 9,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Paseo Natura (Ponti)",
+      "lat": 19.151125,
+      "lng": -96.222739,
+      "minuto_recorrido": 11,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Tiendas 3B",
+      "lat": 19.160197,
+      "lng": -96.221567,
+      "minuto_recorrido": 12,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Farmacia Yza",
+      "lat": 19.161909,
+      "lng": -96.221653,
+      "minuto_recorrido": 14,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Terranova",
+      "lat": 19.165448,
+      "lng": -96.222144,
+      "minuto_recorrido": 15,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Chedraui Tejería",
+      "lat": 19.167594,
+      "lng": -96.223025,
+      "minuto_recorrido": 16,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Comex",
+      "lat": 19.168496,
+      "lng": -96.223433,
+      "minuto_recorrido": 18,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "IMSS Tejería",
+      "lat": 19.17001,
+      "lng": -96.228155,
+      "minuto_recorrido": 20,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Elektra",
+      "lat": 19.169117,
+      "lng": -96.225869,
+      "minuto_recorrido": 21,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Gasolinera Tejería",
+      "lat": 19.167497,
+      "lng": -96.221022,
+      "minuto_recorrido": 22,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Taqueria La Fe",
+      "lat": 19.166745,
+      "lng": -96.218948,
+      "minuto_recorrido": 23,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Progreso",
+      "lat": 19.16447,
+      "lng": -96.213,
+      "minuto_recorrido": 24,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.157626,
+      "lng": -96.195092,
+      "minuto_recorrido": 29,
+      "tiempo_desde_anterior_min": 5
+    },
+    {
+      "nombre": "Base Aeronaval",
+      "lat": 19.153076,
+      "lng": -96.182624,
+      "minuto_recorrido": 37,
+      "tiempo_desde_anterior_min": 8
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.14703,
+      "lng": -96.16733,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Geo del Puerto",
+      "lat": 19.143518,
+      "lng": -96.158956,
+      "minuto_recorrido": 42,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143302,
+      "lng": -96.15844,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Tres Guerras",
+      "lat": 19.148576,
+      "lng": -96.144658,
+      "minuto_recorrido": 51,
+      "tiempo_desde_anterior_min": 6
+    },
+    {
+      "nombre": "Almacenes de cerveza Gpo Modelo",
+      "lat": 19.1512,
+      "lng": -96.143449,
+      "minuto_recorrido": 52,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Carripollo",
+      "lat": 19.15547,
+      "lng": -96.141482,
+      "minuto_recorrido": 54,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Soriana Hiper Floresta",
+      "lat": 19.162662,
+      "lng": -96.138218,
+      "minuto_recorrido": 58,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "El Gigante",
+      "lat": 19.166519,
+      "lng": -96.136511,
+      "minuto_recorrido": 61,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "ISSSTE",
+      "lat": 19.172026,
+      "lng": -96.135665,
+      "minuto_recorrido": 62,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Portales",
+      "lat": 19.175007,
+      "lng": -96.135872,
+      "minuto_recorrido": 63,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Santander Diaz Miron",
+      "lat": 19.18217,
+      "lng": -96.136454,
+      "minuto_recorrido": 64,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Coppel",
+      "lat": 19.187688,
+      "lng": -96.13748,
+      "minuto_recorrido": 68,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Parque Zamora",
+      "lat": 19.20227,
+      "lng": -96.14216,
+      "minuto_recorrido": 71,
+      "tiempo_desde_anterior_min": 3
+    }
+  ],
+  "ULUA_03_REGRESO": [
+    {
+      "nombre": "Salida Centro (Parque Zamora)",
+      "lat": 19.194398,
+      "lng": -96.136049,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Chedraui Centro",
+      "lat": 19.190736,
+      "lng": -96.135328,
+      "minuto_recorrido": 2,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Waldo's Centro",
+      "lat": 19.188948,
+      "lng": -96.135304,
+      "minuto_recorrido": 3,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Cri-Cri",
+      "lat": 19.180454,
+      "lng": -96.135005,
+      "minuto_recorrido": 5,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Cruz Roja",
+      "lat": 19.177866,
+      "lng": -96.134796,
+      "minuto_recorrido": 7,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Portales",
+      "lat": 19.175097,
+      "lng": -96.134455,
+      "minuto_recorrido": 8,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Mercado Malibrán / Pollo Feliz",
+      "lat": 19.161094,
+      "lng": -96.1391,
+      "minuto_recorrido": 12,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Construrama",
+      "lat": 19.159975,
+      "lng": -96.139592,
+      "minuto_recorrido": 13,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Oxxo Pedro I. Mata",
+      "lat": 19.15351,
+      "lng": -96.142525,
+      "minuto_recorrido": 16,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Laguna Real",
+      "lat": 19.147566,
+      "lng": -96.145244,
+      "minuto_recorrido": 18,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143424,
+      "lng": -96.158383,
+      "minuto_recorrido": 21,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147198,
+      "lng": -96.167256,
+      "minuto_recorrido": 23,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.157934,
+      "lng": -96.194955,
+      "minuto_recorrido": 26,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "El Gigante (Carr. Xalapa)",
+      "lat": 19.159215,
+      "lng": -96.198641,
+      "minuto_recorrido": 27,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "City Express",
+      "lat": 19.160325,
+      "lng": -96.201613,
+      "minuto_recorrido": 29,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Pianissimo",
+      "lat": 19.167457,
+      "lng": -96.220504,
+      "minuto_recorrido": 31,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Chedraui Tejería",
+      "lat": 19.167636,
+      "lng": -96.223039,
+      "minuto_recorrido": 32,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "DHL",
+      "lat": 19.165827,
+      "lng": -96.222847,
+      "minuto_recorrido": 33,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Farmacia Guadalajara",
+      "lat": 19.16502,
+      "lng": -96.22189,
+      "minuto_recorrido": 34,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Vázquez",
+      "lat": 19.161669,
+      "lng": -96.221686,
+      "minuto_recorrido": 35,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Ponti",
+      "lat": 19.157333,
+      "lng": -96.221452,
+      "minuto_recorrido": 38,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Espumita",
+      "lat": 19.15141,
+      "lng": -96.22259,
+      "minuto_recorrido": 39,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Gasera",
+      "lat": 19.151002,
+      "lng": -96.223956,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Natura / Laguna",
+      "lat": 19.149208,
+      "lng": -96.228538,
+      "minuto_recorrido": 41,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Entrada Privanzas",
+      "lat": 19.14768,
+      "lng": -96.23564,
+      "minuto_recorrido": 42,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Cairel",
+      "lat": 19.146757,
+      "lng": -96.235228,
+      "minuto_recorrido": 43,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Calle Valla frente a Circuito Jinda",
+      "lat": 19.144449,
+      "lng": -96.23088,
+      "minuto_recorrido": 44,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Cerrada Palma Luna",
+      "lat": 19.14445,
+      "lng": -96.23081,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Frente Palma Marfil",
+      "lat": 19.14445,
+      "lng": -96.23081,
+      "minuto_recorrido": 46,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Cerrada Palma del Cielo",
+      "lat": 19.14445,
+      "lng": -96.23081,
+      "minuto_recorrido": 47,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Terminal El Dorado",
+      "lat": 19.14445,
+      "lng": -96.23081,
+      "minuto_recorrido": 49,
+      "tiempo_desde_anterior_min": 2
+    }
+  ],
+  "ULUA_04_IDA": [
+    {
+      "nombre": "Terminal El Dorado / Matacocuite",
+      "lat": 19.14471,
+      "lng": -96.23046,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Primaria Ejército Mexicano",
+      "lat": 19.146742,
+      "lng": -96.235209,
+      "minuto_recorrido": 10,
+      "tiempo_desde_anterior_min": 10
+    },
+    {
+      "nombre": "OXXO Valle",
+      "lat": 19.147687,
+      "lng": -96.235635,
+      "minuto_recorrido": 14,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Chedraui Bosques",
+      "lat": 19.15107,
+      "lng": -96.22351,
+      "minuto_recorrido": 18,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Taekwondo",
+      "lat": 19.152769,
+      "lng": -96.22222,
+      "minuto_recorrido": 20,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Ponti",
+      "lat": 19.157338,
+      "lng": -96.221351,
+      "minuto_recorrido": 23,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Kiosko",
+      "lat": 19.158383,
+      "lng": -96.221403,
+      "minuto_recorrido": 25,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Lores",
+      "lat": 19.164386,
+      "lng": -96.221829,
+      "minuto_recorrido": 27,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Terranova",
+      "lat": 19.165402,
+      "lng": -96.222182,
+      "minuto_recorrido": 28,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Chedraui Tejería",
+      "lat": 19.167587,
+      "lng": -96.222934,
+      "minuto_recorrido": 29,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "IMSS Tejería",
+      "lat": 19.170063,
+      "lng": -96.228207,
+      "minuto_recorrido": 31,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "DJI",
+      "lat": 19.160979,
+      "lng": -96.203556,
+      "minuto_recorrido": 34,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.157668,
+      "lng": -96.195072,
+      "minuto_recorrido": 36,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Los Carriles",
+      "lat": 19.153079,
+      "lng": -96.182609,
+      "minuto_recorrido": 39,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147043,
+      "lng": -96.167323,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Geo del Puerto",
+      "lat": 19.143525,
+      "lng": -96.158951,
+      "minuto_recorrido": 42,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143311,
+      "lng": -96.158435,
+      "minuto_recorrido": 44,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Gasera (Ejército Mexicano)",
+      "lat": 19.140658,
+      "lng": -96.142567,
+      "minuto_recorrido": 47,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Coca-Cola",
+      "lat": 19.14355,
+      "lng": -96.136056,
+      "minuto_recorrido": 48,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "CBTIS",
+      "lat": 19.142944,
+      "lng": -96.123657,
+      "minuto_recorrido": 51,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Makers",
+      "lat": 19.142173,
+      "lng": -96.121267,
+      "minuto_recorrido": 53,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Banjercito",
+      "lat": 19.140784,
+      "lng": -96.116377,
+      "minuto_recorrido": 55,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Electrolit",
+      "lat": 19.140473,
+      "lng": -96.111718,
+      "minuto_recorrido": 57,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Plaza Américas - Sears",
+      "lat": 19.140733,
+      "lng": -96.106696,
+      "minuto_recorrido": 60,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Plaza Américas - Liverpool",
+      "lat": 19.140992,
+      "lng": -96.104575,
+      "minuto_recorrido": 62,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Plaza Vela",
+      "lat": 19.13581,
+      "lng": -96.10466,
+      "minuto_recorrido": 66,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Plaza Andamar",
+      "lat": 19.13581,
+      "lng": -96.10466,
+      "minuto_recorrido": 68,
+      "tiempo_desde_anterior_min": 2
+    }
+  ],
+  "ULUA_04_REGRESO": [
+    {
+      "nombre": "Plaza Andamar",
+      "lat": 19.13576,
+      "lng": -96.10471,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Plaza Vela",
+      "lat": 19.13543,
+      "lng": -96.104569,
+      "minuto_recorrido": 2,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Plaza Américas - Liverpool",
+      "lat": 19.141159,
+      "lng": -96.104574,
+      "minuto_recorrido": 6,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Plaza Américas - Sears",
+      "lat": 19.14084,
+      "lng": -96.106737,
+      "minuto_recorrido": 8,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Electrolit",
+      "lat": 19.140609,
+      "lng": -96.111709,
+      "minuto_recorrido": 11,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Salud Digna",
+      "lat": 19.141146,
+      "lng": -96.117407,
+      "minuto_recorrido": 13,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Hotel Ibiza",
+      "lat": 19.142306,
+      "lng": -96.121218,
+      "minuto_recorrido": 15,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Plaza Abastos Boticaria",
+      "lat": 19.143086,
+      "lng": -96.123606,
+      "minuto_recorrido": 17,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Coca-Cola",
+      "lat": 19.143636,
+      "lng": -96.136171,
+      "minuto_recorrido": 20,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Gasera (Ejército Mexicano)",
+      "lat": 19.140766,
+      "lng": -96.142587,
+      "minuto_recorrido": 21,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143411,
+      "lng": -96.158389,
+      "minuto_recorrido": 24,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Geo del Puerto",
+      "lat": 19.143626,
+      "lng": -96.158905,
+      "minuto_recorrido": 26,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147109,
+      "lng": -96.167292,
+      "minuto_recorrido": 28,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Los Carriles",
+      "lat": 19.153168,
+      "lng": -96.182571,
+      "minuto_recorrido": 29,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.157943,
+      "lng": -96.194953,
+      "minuto_recorrido": 32,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "DJI",
+      "lat": 19.161059,
+      "lng": -96.203521,
+      "minuto_recorrido": 34,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "IMSS Tejería",
+      "lat": 19.16828,
+      "lng": -96.22271,
+      "minuto_recorrido": 37,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Chedraui Tejería",
+      "lat": 19.167646,
+      "lng": -96.223049,
+      "minuto_recorrido": 39,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Terranova",
+      "lat": 19.165401,
+      "lng": -96.222182,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Lores",
+      "lat": 19.164386,
+      "lng": -96.221829,
+      "minuto_recorrido": 41,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Kiosko",
+      "lat": 19.158379,
+      "lng": -96.221498,
+      "minuto_recorrido": 43,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Ponti",
+      "lat": 19.157334,
+      "lng": -96.221435,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Farmacias Similares",
+      "lat": 19.152789,
+      "lng": -96.222328,
+      "minuto_recorrido": 48,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Natura",
+      "lat": 19.149183,
+      "lng": -96.228563,
+      "minuto_recorrido": 50,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Privanzas",
+      "lat": 19.147678,
+      "lng": -96.235633,
+      "minuto_recorrido": 54,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Cairel",
+      "lat": 19.146739,
+      "lng": -96.235213,
+      "minuto_recorrido": 58,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Oxxo Privanzas",
+      "lat": 19.144987,
+      "lng": -96.233936,
+      "minuto_recorrido": 68,
+      "tiempo_desde_anterior_min": 10
+    },
+    {
+      "nombre": "Calle Valla frente a Circuito Jinda",
+      "lat": 19.144455,
+      "lng": -96.230887,
+      "minuto_recorrido": 70,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Terminal El Dorado",
+      "lat": 19.14471,
+      "lng": -96.23045,
+      "minuto_recorrido": 72,
+      "tiempo_desde_anterior_min": 2
+    }
+  ],
+  "ULUA_07_IDA": [
+    {
+      "nombre": "Terminal Matacocuite",
+      "lat": 19.12836,
+      "lng": -96.22596,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Oxxo Segundo",
+      "lat": 19.127632,
+      "lng": -96.22368,
+      "minuto_recorrido": 1,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Oxxo Valle Alto",
+      "lat": 19.127611,
+      "lng": -96.218633,
+      "minuto_recorrido": 4,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Chedrahui bosque",
+      "lat": 19.13847,
+      "lng": -96.22039,
+      "minuto_recorrido": 6,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Bosques Curva",
+      "lat": 19.151125,
+      "lng": -96.222555,
+      "minuto_recorrido": 9,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.157674,
+      "lng": -96.195068,
+      "minuto_recorrido": 12,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Los Ferrocarriles",
+      "lat": 19.15309,
+      "lng": -96.18261,
+      "minuto_recorrido": 20,
+      "tiempo_desde_anterior_min": 8
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.14704,
+      "lng": -96.167324,
+      "minuto_recorrido": 24,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Geo del Puerto",
+      "lat": 19.143525,
+      "lng": -96.158951,
+      "minuto_recorrido": 30,
+      "tiempo_desde_anterior_min": 6
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143312,
+      "lng": -96.158434,
+      "minuto_recorrido": 31,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Coca-Cola",
+      "lat": 19.143549,
+      "lng": -96.136044,
+      "minuto_recorrido": 34,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "JM Romo",
+      "lat": 19.14614,
+      "lng": -96.12875,
+      "minuto_recorrido": 37,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Prendamex",
+      "lat": 19.14485,
+      "lng": -96.12597,
+      "minuto_recorrido": 39,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Sam's Club",
+      "lat": 19.14306,
+      "lng": -96.124,
+      "minuto_recorrido": 41,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Cuchins",
+      "lat": 19.14076,
+      "lng": -96.11638,
+      "minuto_recorrido": 45,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Prissa",
+      "lat": 19.14031,
+      "lng": -96.10867,
+      "minuto_recorrido": 49,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Santander",
+      "lat": 19.14101,
+      "lng": -96.10452,
+      "minuto_recorrido": 50,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Plaza Andamar",
+      "lat": 19.138753,
+      "lng": -96.103651,
+      "minuto_recorrido": 52,
+      "tiempo_desde_anterior_min": 2
+    }
+  ],
+  "ULUA_07_REGRESO": [
+    {
+      "nombre": "Plaza Andamar",
+      "lat": 19.138737,
+      "lng": -96.103431,
+      "minuto_recorrido": 0,
+      "tiempo_desde_anterior_min": 0
+    },
+    {
+      "nombre": "Santander",
+      "lat": 19.141147,
+      "lng": -96.104474,
+      "minuto_recorrido": 2,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Prissa",
+      "lat": 19.14042,
+      "lng": -96.10883,
+      "minuto_recorrido": 3,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Cuchins",
+      "lat": 19.14094,
+      "lng": -96.11673,
+      "minuto_recorrido": 7,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Sam's Club",
+      "lat": 19.14287,
+      "lng": -96.12305,
+      "minuto_recorrido": 11,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Prendamex",
+      "lat": 19.14505,
+      "lng": -96.12599,
+      "minuto_recorrido": 13,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "JM Romo",
+      "lat": 19.14623,
+      "lng": -96.12856,
+      "minuto_recorrido": 15,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Coca-Cola",
+      "lat": 19.143633,
+      "lng": -96.136166,
+      "minuto_recorrido": 18,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Central de Abastos",
+      "lat": 19.143417,
+      "lng": -96.158386,
+      "minuto_recorrido": 21,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Geo del Puerto",
+      "lat": 19.143631,
+      "lng": -96.158902,
+      "minuto_recorrido": 22,
+      "tiempo_desde_anterior_min": 1
+    },
+    {
+      "nombre": "Las Bajadas",
+      "lat": 19.147113,
+      "lng": -96.16729,
+      "minuto_recorrido": 28,
+      "tiempo_desde_anterior_min": 6
+    },
+    {
+      "nombre": "Los Ferrocarriles",
+      "lat": 19.15203,
+      "lng": -96.1796,
+      "minuto_recorrido": 32,
+      "tiempo_desde_anterior_min": 4
+    },
+    {
+      "nombre": "Las Amapolas",
+      "lat": 19.15794,
+      "lng": -96.194955,
+      "minuto_recorrido": 40,
+      "tiempo_desde_anterior_min": 8
+    },
+    {
+      "nombre": "Progreso",
+      "lat": 19.16828,
+      "lng": -96.22271,
+      "minuto_recorrido": 43,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Pianissimo",
+      "lat": 19.16828,
+      "lng": -96.22271,
+      "minuto_recorrido": 46,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Chedraui",
+      "lat": 19.127619,
+      "lng": -96.218623,
+      "minuto_recorrido": 48,
+      "tiempo_desde_anterior_min": 2
+    },
+    {
+      "nombre": "Farmacia Guadalajara",
+      "lat": 19.12764,
+      "lng": -96.223673,
+      "minuto_recorrido": 51,
+      "tiempo_desde_anterior_min": 3
+    },
+    {
+      "nombre": "Vázquez (Matacocuite)",
+      "lat": 19.12837,
+      "lng": -96.22596,
+      "minuto_recorrido": 52,
+      "tiempo_desde_anterior_min": 1
+    }
+  ]
+}

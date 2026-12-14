@@ -1,0 +1,23 @@
+[
+  {"nombre": "Aquarium de Veracruz", "lat": 19.18718, "lng": -96.12289},
+  {"nombre": "Yepas Las Vegas", "lat": 19.13579, "lng": -96.13325},
+  {"nombre": "Yepas Guillermo Prieto", "lat": 19.13873, "lng": -96.12458},
+  {"nombre": "Yepas Río Nilo", "lat": 19.13766, "lng": -96.14058},
+  {"nombre": "Yepas Vía Muerta", "lat": 19.11912, "lng": -96.10650},
+  {"nombre": "Yepas Zócalo Boca del Río", "lat": 19.10070, "lng": -96.10552},
+  {"nombre": "Yepas Parque Zamora / Independencia", "lat": 19.19312, "lng": -96.13845},
+  {"nombre": "Yepas 5 de Mayo (Centro)", "lat": 19.19725, "lng": -96.14018},
+  {"nombre": "Yepas Díaz Mirón / Bolívar", "lat": 19.18240, "lng": -96.13615},
+  {"nombre": "Yepas Díaz Mirón / Tuero Molina", "lat": 19.17485, "lng": -96.13890},
+  {"nombre": "Yepas Ejército Mexicano / Urano", "lat": 19.14620, "lng": -96.13480},
+  {"nombre": "Yepas Ruiz Cortines / Costa Verde", "lat": 19.16045, "lng": -96.11830},
+  {"nombre": "Yepas Floresta / Paseo Floresta Oriente", "lat": 19.16490, "lng": -96.16120},
+  {"nombre": "Yepas Miguel Alemán / Cabeza Olmeca", "lat": 19.15610, "lng": -96.17850},
+  {"nombre": "Yepas Dos Caminos / J.B. Lobos", "lat": 19.17280, "lng": -96.18340},
+  {"nombre": "Yepas Las Bajadas / Carretera Veracruz-Xalapa", "lat": 19.16540, "lng": -96.20890},
+  {"nombre": "Yepas Puente Roto / Tejería", "lat": 19.16890, "lng": -96.23510},
+  {"nombre": "Yepas Fracc. Paseo de las Palmas / Dos Lomas", "lat": 19.14360, "lng": -96.19680},
+  {"nombre": "Yepas El Dorado / Boca del Río", "lat": 19.09280, "lng": -96.10390},
+  {"nombre": "Yepas Cuauhtémoc / Raz y Guzmán", "lat": 19.19580, "lng": -96.15420},
+  {"nombre": "Yepas Rafael Cuervo / Brisas", "lat": 19.21840, "lng": -96.17560}
+]
