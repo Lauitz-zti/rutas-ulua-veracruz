@@ -52,10 +52,11 @@ class RutaUlua(Base):
     id_ruta = Column(Integer, primary_key=True, autoincrement=True)
     codigo_ruta = Column(String(30), unique=True, nullable=False)
     nombre = Column(String(100), nullable=False)
+    color_hex = Column(String(10), default="#0284c7")  # Nuevo: color de la ruta en el mapa
     costo_pasaje = Column(Float, nullable=False)
     frecuencia_estimada_min = Column(Integer, default=12)
     activa = Column(Boolean, default=True)
-
+ 
     tramos = relationship(
         "TramoRuta",
         back_populates="ruta",

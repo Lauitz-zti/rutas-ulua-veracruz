@@ -42,7 +42,7 @@ class UluaRepository:
         Devuelve paradas oficiales, rutas activas, sus tramos ordenados
         y horarios operativos listos para construir el grafo multimodal.
         """
-        paradas = self.obtener_paradas(solo_oficiales=True)
+        paradas = self.obtener_paradas(solo_oficiales=False)
         rutas_db = (
             self.db.query(RutaUlua)
             .options(joinedload(RutaUlua.tramos), joinedload(RutaUlua.horarios))
@@ -126,3 +126,86 @@ class UluaRepository:
         self.db.commit()
         self.db.refresh(viaje)
         return viaje
+
+    # --- RUTAS DETALLADAS PARA API ---
+    def obtener_rutas_detalladas(self) -> List[Dict]:
+        rutas_db = (
+            self.db.query(RutaUlua)
+            .options(joinedload(RutaUlua.tramos).joinedload(TramoRuta.origen))
+            .options(joinedload(RutaUlua.tramos).joinedload(TramoRuta.destino))
+            .filter(RutaUlua.activa.is_(True))
+            .all()
+        )
+        resultado = []
+        for r in rutas_db:
+            paradas_ruta = []
+            vistas = set()
+            tramos_list = []
+            for t in r.tramos:
+                for p in (t.origen, t.destino):
+                    if p.es_oficial and p.id_parada not in vistas:
+                        vistas.add(p.id_parada)
+                        paradas_ruta.append({
+                            "id_parada": p.id_parada,
+                            "nombre": p.nombre,
+                            "lat": p.latitud,
+                            "lng": p.longitud,
+                        })
+                tramos_list.append({
+                    "id_tramo": t.id_tramo,
+                    "origen": [t.origen.latitud, t.origen.longitud],
+                    "destino": [t.destino.latitud, t.destino.longitud],
+                    "tiempo_min": t.tiempo_traslado_min,
+                    "polilinea": t.polilinea_codificada,
+                })
+            resultado.append({
+                "id_ruta": r.id_ruta,
+                "codigo": r.codigo_ruta,
+                "nombre": r.nombre,
+                "color": r.color_hex,
+                "costo": r.costo_pasaje,
+                "paradas": paradas_ruta,
+                "tramos": tramos_list,
+            })
+        return resultado
+
+    def obtener_rutas_detalladas(self) -> List[Dict]:
+        rutas_db = (
+            self.db.query(RutaUlua)
+            .options(joinedload(RutaUlua.tramos).joinedload(TramoRuta.origen))
+            .options(joinedload(RutaUlua.tramos).joinedload(TramoRuta.destino))
+            .filter(RutaUlua.activa.is_(True))
+            .all()
+        )
+        resultado = []
+        for r in rutas_db:
+            paradas_ruta = []
+            vistas = set()
+            tramos_list = []
+            for t in r.tramos:
+                for p in (t.origen, t.destino):
+                    if p.es_oficial and p.id_parada not in vistas:
+                        vistas.add(p.id_parada)
+                        paradas_ruta.append({
+                            "id_parada": p.id_parada,
+                            "nombre": p.nombre,
+                            "lat": p.latitud,
+                            "lng": p.longitud,
+                        })
+                tramos_list.append({
+                    "id_tramo": t.id_tramo,
+                    "origen": [t.origen.latitud, t.origen.longitud],
+                    "destino": [t.destino.latitud, t.destino.longitud],
+                    "tiempo_min": t.tiempo_traslado_min,
+                    "polilinea": t.polilinea_codificada,
+                })
+            resultado.append({
+                "id_ruta": r.id_ruta,
+                "codigo": r.codigo_ruta,
+                "nombre": r.nombre,
+                "color": r.color_hex,
+                "costo": r.costo_pasaje,
+                "paradas": paradas_ruta,
+                "tramos": tramos_list,
+            })
+        return resultado
