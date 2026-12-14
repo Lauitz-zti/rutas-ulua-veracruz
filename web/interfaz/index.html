@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rutas Ulúa Veracruz</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="/static/css/estilos.css">
+</head>
+<body>
+    <aside id="panel">
+        <header>
+            <h1>🚌 Rutas Ulúa Veracruz</h1>
+            <p>Tarifa única: <strong>$13</strong> con tarjeta, <strong>$15</strong> en efectivo</p>
+        </header>
+
+        <div class="contenido">
+            <section class="card">
+                <h2>¿A dónde vas?</h2>
+                <ol class="guia">
+                    <li><span class="pin origen">A</span> Toca el mapa para marcar tu <strong>origen</strong></li>
+                    <li><span class="pin destino">B</span> Toca otra vez para marcar tu <strong>destino</strong></li>
+                </ol>
+                <div class="fila">
+                    <button class="btn-sec" onclick="usarGPSNavegador()">📍 Usar mi GPS</button>
+                    <button class="btn-sec" onclick="limpiarSeleccionViaje()">✕ Limpiar puntos</button>
+                </div>
+                <div id="estado-gps" class="sub" aria-live="polite">Aún no has marcado ningún punto.</div>
+                <button class="btn-primary" onclick="calcularRuta()">Calcular mejor ruta</button>
+            </section>
+
+            <div id="estado-fallos" class="card oculto"></div>
+            <div id="resultado" class="card" aria-live="polite">Aquí aparecerá tu viaje paso a paso.</div>
+
+            <details class="card">
+                <summary>🗺️ Explorar rutas y paradas</summary>
+                <select id="select-linea" aria-label="Ruta" onchange="seleccionarLineaDesdeBox()">
+                    <option value="">-- Elige una ruta Ulúa --</option>
+                </select>
+                <div class="fila">
+                    <button id="btn-ida" class="btn-sentido activo" onclick="cambiarSentido('IDA')">Ida</button>
+                    <button id="btn-regreso" class="btn-sentido" onclick="cambiarSentido('REGRESO')">Regreso</button>
+                </div>
+                <div id="panel-paradas-ruta" class="oculto">
+                    <div class="encabezado-paradas">
+                        <strong id="titulo-paradas-ruta">Paradas</strong>
+                        <button class="btn-mini btn-sec" onclick="cerrarParadasRuta()">Ocultar</button>
+                    </div>
+                    <div id="lista-paradas-ruta" class="lista-paradas-ruta"></div>
+                </div>
+            </details>
+
+            <details class="card" open>
+                <summary>💳 Pago y horario</summary>
+                <div class="fila">
+                    <div>
+                        <label for="metodo-pago">Método de pago</label>
+                        <select id="metodo-pago" onchange="actualizarEtiquetaSaldo()">
+                            <option value="tarjeta" selected>Tarjeta ($13)</option>
+                            <option value="efectivo">Efectivo ($15)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label id="lbl-saldo" for="saldo">Saldo tarjeta ($)</label>
+                        <input id="saldo" type="number" min="0" value="50">
+                    </div>
+                </div>
+                <label for="hora-salida">Hora de salida</label>
+                <input id="hora-salida" type="time">
+                <label class="check"><input type="checkbox" id="recarga-abordo" checked> Permitir recarga a bordo (+$50)</label>
+                <label class="check"><input type="checkbox" id="ver-recargas" checked onchange="togglePuntosRecarga()"> Ver puntos de recarga en el mapa</label>
+                <button class="btn-warn" onclick="irAPuntoRecargaCercano()">Ir a recargar mi tarjeta</button>
+            </details>
+
+            <details class="card">
+                <summary>🚧 Modo evaluador (incidentes)</summary>
+                <p class="sub">Activa el bloqueo y toca una calle de la ruta. Puedes poner varios.</p>
+                <div class="fila">
+                    <button type="button" id="btn-modo-bloqueo" class="btn-warn" onclick="toggleModoBloqueoMapa()">Poner bloqueo en mapa</button>
+                    <button type="button" class="btn-sec" onclick="restaurarRed()">Restaurar</button>
+                </div>
+            </details>
+        </div>
+    </aside>
+
+    <main class="zona-mapa">
+        <div id="mapa"></div>
+        <ul class="leyenda" aria-label="Simbología">
+            <li><i style="background:#22c55e"></i>Origen</li>
+            <li><i style="background:#f43f5e"></i>Destino</li>
+            <li><i style="background:#f59e0b"></i>Recarga</li>
+            <li><i class="linea"></i>A pie</li>
+        </ul>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/static/js/mapa.js"></script>
+</body>
+</html>

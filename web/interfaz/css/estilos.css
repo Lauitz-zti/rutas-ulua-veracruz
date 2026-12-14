@@ -1,0 +1,71 @@
+:root {
+    --marino: #0b3954; --mar: #087e8b; --fondo: #eef4f6; --blanco: #fff;
+    --texto: #17303d; --suave: #566d79; --borde: #d3e0e5; --coral: #c2410c;
+}
+* { box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { margin: 0; display: flex; height: 100vh; background: var(--fondo); color: var(--texto); }
+
+#panel { width: 400px; flex-shrink: 0; overflow-y: auto; box-shadow: 2px 0 12px #0b395433; z-index: 1; }
+header { background: var(--marino); color: #fff; padding: 18px 20px; border-bottom: 5px solid #f4b942; }
+h1 { margin: 0; font-size: 1.35rem; }
+header p { margin: 6px 0 0; font-size: .85rem; color: #cfe3ee; }
+.contenido { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+
+.card { background: var(--blanco); border: 1px solid var(--borde); border-radius: 12px; padding: 14px; font-size: .9rem; line-height: 1.45; }
+h2 { margin: 0; font-size: 1.1rem; }
+summary { cursor: pointer; font-weight: 700; }
+details[open] summary { margin-bottom: 12px; }
+details > * + *, section > * + * { margin-top: 10px; }
+
+.guia { list-style: none; padding: 0; margin-bottom: 0; }
+.guia li { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+.pin { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; flex-shrink: 0; }
+.origen { background: #15803d; }
+.destino { background: #be123c; }
+
+.sub { font-size: .82rem; color: var(--suave); }
+label { display: block; font-size: .82rem; font-weight: 600; margin-bottom: 4px; }
+select, input { width: 100%; padding: 9px 10px; border: 1px solid var(--borde); border-radius: 8px; background: #fff; color: var(--texto); font-size: .9rem; }
+.check { display: flex; align-items: center; gap: 8px; font-weight: 400; cursor: pointer; }
+.check input { width: 18px; height: 18px; flex-shrink: 0; margin: 0; accent-color: var(--mar); }
+.fila { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+button { padding: 10px; border: 1px solid transparent; border-radius: 8px; font-weight: 600; font-size: .88rem; cursor: pointer; }
+button:hover { filter: brightness(.94); }
+:focus-visible { outline: 3px solid #f4b942; outline-offset: 2px; }
+.btn-primary { width: 100%; background: var(--mar); color: #fff; font-size: 1rem; padding: 13px; }
+.btn-sec { background: #fff; color: var(--marino); border-color: var(--borde); }
+.btn-warn { width: 100%; background: #fff4e5; color: var(--coral); border-color: #f5c48a; }
+.btn-sentido { background: #fff; color: var(--marino); border-color: var(--borde); }
+.btn-sentido.activo { background: var(--marino); color: #fff; }
+
+.encabezado-paradas { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.lista-paradas-ruta { max-height: 240px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+.parada-item { display: flex; align-items: center; gap: 8px; padding: 7px 8px; background: var(--fondo); border-radius: 8px; font-size: .82rem; }
+.parada-nombre { flex: 1; cursor: pointer; }
+.parada-nombre:hover { color: var(--mar); text-decoration: underline; }
+.acciones-parada { display: flex; gap: 4px; }
+.btn-mini { padding: 4px 8px; font-size: .74rem; }
+.btn-orig { background: #15803d; color: #fff; }
+.btn-dest { background: #be123c; color: #fff; }
+
+.paso { padding: 10px 0; border-bottom: 1px solid var(--borde); }
+.paso:last-child { border-bottom: none; }
+.badge { display: inline-block; padding: 2px 7px; margin-right: 4px; border-radius: 99px; font-size: .72rem; font-weight: 700; color: #fff; }
+.b-bus { background: #0369a1; }
+.b-walk { background: #15803d; }
+.b-alert { background: #b91c1c; }
+.oculto { display: none; }
+
+.zona-mapa { flex: 1; position: relative; min-width: 0; }
+#mapa { width: 100%; height: 100%; }
+.leyenda { position: absolute; right: 12px; top: 12px; z-index: 1000; margin: 0; padding: 10px 14px; list-style: none; background: #fff; border-radius: 10px; box-shadow: 0 2px 10px #0003; font-size: .8rem; }
+.leyenda li { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
+.leyenda i { width: 12px; height: 12px; border-radius: 50%; }
+.leyenda i.linea { height: 0; border-radius: 0; border-top: 3px dashed #10b981; }
+
+@media (max-width: 700px) {
+    body { flex-direction: column; }
+    .zona-mapa { order: -1; flex: none; height: 48vh; }
+    #panel { width: 100%; flex: 1; min-height: 0; }
+}
