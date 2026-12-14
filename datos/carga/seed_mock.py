@@ -1,5 +1,8 @@
+import json
+import math
 from datetime import time
-# Nota: si tu archivo se llama 'connection.py' con doble 'n', ajusta el import
+from pathlib import Path
+
 from datos.bd.conection import SessionLocal, inicializar_bd
 from datos.bd.models import (
     EventoEstocastico,
@@ -10,93 +13,167 @@ from datos.bd.models import (
     Usuario,
 )
 
+CARPETA_CARGA = Path(__file__).resolve().parent
+ARCHIVOS_JSON = [
+    CARPETA_CARGA / "Dorado.json",
+    CARPETA_CARGA / "matacocuite_ulua_2.json",
+]
+
+
+def _distancia_km(p1, p2):
+    lat1, lon1 = math.radians(p1[0]), math.radians(p1[1])
+    lat2, lon2 = math.radians(p2[0]), math.radians(p2[1])
+    dlat, dlon = lat2 - lat1, lon2 - lon1
+    a = math.sin(dlat / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon / 2) ** 2
+    return 6371.0 * 2 * math.asin(math.sqrt(a))
+
+
+def _dist_seg(A, B, P):
+    ax, ay = A[1], A[0]
+    bx, by = B[1], B[0]
+    px, py = P[1], P[0]
+    dx, dy = bx - ax, by - ay
+    if dx == 0 and dy == 0:
+        return _distancia_km(A, P), 0.0
+    t = max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)))
+    proy = [ay + t * dy, ax + t * dx]
+    return _distancia_km(proy, P), t
+
+
+def _proyectar_en_linea(linea, p):
+    P = (p["lat"], p["lng"])
+    mejor = min(
+        range(len(linea) - 1),
+        key=lambda i: _dist_seg(linea[i], linea[i + 1], P)[0],
+    )
+    d, t = _dist_seg(linea[mejor], linea[mejor + 1], P)
+    return d, mejor + t
+
+
+def _recorte(linea, a, b):
+    """Extrae todos los vértices viales de `linea` comprendidos entre las paradas `a` y `b`."""
+    da, pos_a = _proyectar_en_linea(linea, a)
+    db, pos_b = _proyectar_en_linea(linea, b)
+    if da > 1.5 or db > 1.5 or pos_b <= pos_a:
+        return [[a["lat"], a["lng"]], [b["lat"], b["lng"]]]
+    i_start = int(math.floor(pos_a)) + 1
+    i_end = int(math.floor(pos_b))
+    medio = [list(v) for v in linea[i_start:i_end + 1]]
+    return [[a["lat"], a["lng"]], *medio, [b["lat"], b["lng"]]]
+
+
+def _elegir_trazo_para_paradas(trazos, stops):
+    mejor_linea = trazos[0]
+    mejor_score = -1
+    for t in trazos:
+        for cand in (t, list(reversed(t))):
+            proys = [_proyectar_en_linea(cand, p) for p in stops]
+            cercanas = sum(1 for d, _ in proys if d < 0.5)
+            crecientes = sum(1 for k in range(len(proys) - 1) if proys[k + 1][1] > proys[k][1])
+            score = cercanas * 2 + crecientes
+            if score > mejor_score:
+                mejor_score = score
+                mejor_linea = cand
+    return mejor_linea
+
 
 def poblar_base_datos():
     inicializar_bd()
     db = SessionLocal()
 
-    # Evitar duplicados si el script se corre dos veces
     if db.query(Parada).first():
-        print("La base de datos ya contiene datos. Si quieres reiniciar, borra 'ulua_veracruz.db' y vuelve a correr.")
+        print("La base de datos ya tiene datos. Borra 'datos/ulua_veracruz.db' para regenerarla.")
         db.close()
         return
 
-    # 1. Usuarios de prueba
-    usuarios = [
-        Usuario(
-            nombre="Estudiante UV",
-            email="pasajero@veracruz.mx",
-            password_hash="hash_demo_123",
-            presupuesto_default=30.0,
-            max_caminata_metros=600,
-            rol="pasajero",
-        ),
-        Usuario(
-            nombre="Equipo Recoleccion",
-            email="admin@ulua.mx",
-            password_hash="hash_admin_123",
-            rol="admin",
-        ),
-    ]
-    db.add_all(usuarios)
+    db.add(Usuario(nombre="Pasajero Veracruz", email="pasajero@veracruz.mx", password_hash="demo123"))
     db.flush()
 
-    # 2. Paradas en Veracruz - Boca del Río (incluye 1 no oficial para probar el filtro de multas)
-    paradas_data = [
-        Parada(codigo_parada="VER_ZOCALO", nombre="Zócalo / Malecón", referencia="Bahía frente a Gran Café", latitud=19.2006, longitud=-96.1385, es_oficial=True, zona="Centro"),
-        Parada(codigo_parada="VER_ZAMORA", nombre="Parque Zamora / Díaz Mirón", referencia="Parabús oficial Av. Díaz Mirón", latitud=19.1925, longitud=-96.1370, es_oficial=True, zona="Centro"),
-        Parada(codigo_parada="VER_ACUARIO", nombre="Acuario de Veracruz", referencia="Bahía sobre Blvd. Ávila Camacho", latitud=19.1852, longitud=-96.1245, es_oficial=True, zona="Costa"),
-        Parada(codigo_parada="VER_CRUCERO_PROHIBIDO", nombre="Esquina sin bahía (Zona Multa)", referencia="Cruce peligroso sin parada", latitud=19.1750, longitud=-96.1200, es_oficial=False, zona="Costa"),
-        Parada(codigo_parada="VER_EJERCITO", nombre="Av. Ejército Mexicano", referencia="Frente a plaza comercial", latitud=19.1520, longitud=-96.1180, es_oficial=True, zona="Sur"),
-        Parada(codigo_parada="BOC_AMERICAS", nombre="Plaza Américas", referencia="Parabús sobre Ruiz Cortines", latitud=19.1415, longitud=-96.1048, es_oficial=True, zona="Boca del Río"),
-        Parada(codigo_parada="BOC_UV_MOCAMBO", nombre="Campus UV Mocambo", referencia="Entrada principal Calz. Juan Pablo II", latitud=19.1565, longitud=-96.1125, es_oficial=True, zona="Boca del Río"),
-        Parada(codigo_parada="BOC_CENTRO", nombre="Cabecera Boca del Río", referencia="Palacio Municipal", latitud=19.1065, longitud=-96.1060, es_oficial=True, zona="Boca del Río"),
-    ]
-    db.add_all(paradas_data)
+    rutas_json = []
+    for archivo in ARCHIVOS_JSON:
+        if archivo.exists():
+            with archivo.open("r", encoding="utf-8") as f:
+                rutas_json.extend(json.load(f))
+
+    tramos_totales = []
+    total_paradas = 0
+
+    with (CARPETA_CARGA / "paradas_oficiales.json").open(encoding="utf-8-sig") as f:
+        oficiales = json.load(f)
+
+    trazos = [r[s]["linea"] for r in rutas_json for s in ("ida", "regreso")]
+    colores = {r["num"]: r["color"] for r in rutas_json}
+
+    for codigo, stops in oficiales.items():
+        num = int(codigo.split("_")[1])
+        linea = _elegir_trazo_para_paradas(trazos, stops)
+        ruta = RutaUlua(
+            codigo_ruta=codigo,
+            nombre=f"Ulúa {num} → {stops[-1]['nombre']}",
+            color_hex=colores[num],
+            costo_pasaje=13.0,
+            frecuencia_estimada_min=10 if num in (3, 8) else 12,
+        )
+        db.add(ruta)
+        db.flush()
+        db.add(
+            HorarioOperacion(
+                id_ruta=ruta.id_ruta,
+                tipo_dia="LUN_VIE",
+                hora_primer_salida=time(5, 30),
+                hora_ultimo_descenso=time(23, 0),
+            )
+        )
+
+        ids = []
+        for i, p in enumerate(stops):
+            parada = Parada(
+                codigo_parada=f"{codigo}_{i:03d}",
+                nombre=p["nombre"],
+                referencia=ruta.nombre,
+                latitud=p["lat"],
+                longitud=p["lng"],
+                es_oficial=True,
+                zona="Veracruz",
+            )
+            db.add(parada)
+            db.flush()
+            ids.append(parada.id_parada)
+        total_paradas += len(ids)
+
+        for i in range(len(stops) - 1):
+            a, b = stops[i], stops[i + 1]
+            forma = _recorte(linea, a, b)
+            km = sum(_distancia_km(x, y) for x, y in zip(forma, forma[1:]))
+            tramos_totales.append(
+                TramoRuta(
+                    id_ruta=ruta.id_ruta,
+                    orden_secuencia=i + 1,
+                    parada_origen_id=ids[i],
+                    parada_destino_id=ids[i + 1],
+                    tiempo_traslado_min=max(b["tiempo_desde_anterior_min"], 0.5),
+                    distancia_km=round(km, 3),
+                    polilinea_codificada=json.dumps(forma),
+                )
+            )
+
+    db.add_all(tramos_totales)
     db.flush()
-    p = {parada.codigo_parada: parada.id_parada for parada in paradas_data}
 
-    # 3. Rutas Ulúa ficticias pero conectadas para permitir transbordos
-    ruta_blvd = RutaUlua(codigo_ruta="ULUA_BLVD", nombre="Ulúa - Circuito Boulevard", costo_pasaje=15.0, frecuencia_estimada_min=10)
-    ruta_dm = RutaUlua(codigo_ruta="ULUA_DM", nombre="Ulúa - Díaz Mirón / Mocambo", costo_pasaje=15.0, frecuencia_estimada_min=12)
-    ruta_boca = RutaUlua(codigo_ruta="ULUA_BOCA", nombre="Ulúa - Ejército Mexicano / Boca", costo_pasaje=15.0, frecuencia_estimada_min=15)
-    db.add_all([ruta_blvd, ruta_dm, ruta_boca])
-    db.flush()
-
-    # 4. Horarios de operación (para validar hora de descenso en CSP)
-    for r in [ruta_blvd, ruta_dm, ruta_boca]:
-        db.add(HorarioOperacion(id_ruta=r.id_ruta, tipo_dia="LUN_VIE", hora_primer_salida=time(5, 30), hora_ultimo_descenso=time(22, 30)))
-        db.add(HorarioOperacion(id_ruta=r.id_ruta, tipo_dia="SABADO", hora_primer_salida=time(6, 0), hora_ultimo_descenso=time(22, 0)))
-
-    # 5. Tramos dirigidos (secuencia de paradas)
-    tramos = [
-        # Ruta 1: Zócalo -> Acuario -> Plaza Américas -> Boca Centro
-        TramoRuta(id_ruta=ruta_blvd.id_ruta, orden_secuencia=1, parada_origen_id=p["VER_ZOCALO"], parada_destino_id=p["VER_ACUARIO"], tiempo_traslado_min=9.0, distancia_km=2.8),
-        TramoRuta(id_ruta=ruta_blvd.id_ruta, orden_secuencia=2, parada_origen_id=p["VER_ACUARIO"], parada_destino_id=p["BOC_AMERICAS"], tiempo_traslado_min=16.0, distancia_km=5.4),
-        TramoRuta(id_ruta=ruta_blvd.id_ruta, orden_secuencia=3, parada_origen_id=p["BOC_AMERICAS"], parada_destino_id=p["BOC_CENTRO"], tiempo_traslado_min=12.0, distancia_km=4.1),
-
-        # Ruta 2: Zócalo -> Zamora -> UV Mocambo -> Plaza Américas (cruza con Ruta 1 y 3)
-        TramoRuta(id_ruta=ruta_dm.id_ruta, orden_secuencia=1, parada_origen_id=p["VER_ZOCALO"], parada_destino_id=p["VER_ZAMORA"], tiempo_traslado_min=6.0, distancia_km=1.5),
-        TramoRuta(id_ruta=ruta_dm.id_ruta, orden_secuencia=2, parada_origen_id=p["VER_ZAMORA"], parada_destino_id=p["BOC_UV_MOCAMBO"], tiempo_traslado_min=18.0, distancia_km=5.2),
-        TramoRuta(id_ruta=ruta_dm.id_ruta, orden_secuencia=3, parada_origen_id=p["BOC_UV_MOCAMBO"], parada_destino_id=p["BOC_AMERICAS"], tiempo_traslado_min=7.0, distancia_km=2.1),
-
-        # Ruta 3: Zamora -> Ejército Mexicano -> Boca Centro
-        TramoRuta(id_ruta=ruta_boca.id_ruta, orden_secuencia=1, parada_origen_id=p["VER_ZAMORA"], parada_destino_id=p["VER_EJERCITO"], tiempo_traslado_min=15.0, distancia_km=4.8),
-        TramoRuta(id_ruta=ruta_boca.id_ruta, orden_secuencia=2, parada_origen_id=p["VER_EJERCITO"], parada_destino_id=p["BOC_CENTRO"], tiempo_traslado_min=14.0, distancia_km=5.3),
-    ]
-    db.add_all(tramos)
-    db.flush()
-
-    # 6. Eventos estocásticos de ejemplo (para probar tolerancia a fallos)
-    eventos = [
-        EventoEstocastico(id_tramo=tramos[1].id_tramo, id_ruta=ruta_blvd.id_ruta, tipo_evento="TRAFICO_PESADO", multiplicador_tiempo=1.8, probabilidad_ocurrencia=0.35),
-        EventoEstocastico(id_tramo=tramos[4].id_tramo, id_ruta=ruta_dm.id_ruta, tipo_evento="DESVIO_VIAL", multiplicador_tiempo=2.2, probabilidad_ocurrencia=0.20),
-    ]
-    db.add_all(eventos)
+    if len(tramos_totales) > 80:
+        db.add(
+            EventoEstocastico(
+                id_tramo=tramos_totales[80].id_tramo,
+                id_ruta=tramos_totales[80].id_ruta,
+                tipo_evento="TRAFICO_EJERCITO_MEXICANO",
+                multiplicador_tiempo=1.85,
+                probabilidad_ocurrencia=0.50,
+            )
+        )
 
     db.commit()
     db.close()
-    print("¡Base de datos poblada exitosamente con paradas, rutas Ulúa y eventos estocásticos de prueba!")
+    print(f"Listo: 8 recorridos, {total_paradas} paradas oficiales y {len(tramos_totales)} tramos.")
 
 
 if __name__ == "__main__":
